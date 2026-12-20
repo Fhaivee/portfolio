@@ -1040,6 +1040,21 @@ button, a[href] {
   border-top: var(--border-ink);
   padding-top: 14px;
   margin-top: auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.project-link-promo {
+  background: var(--color-sunburst);
+  color: #000000;
+  border-color: #000000;
+}
+
+.project-link-promo:hover {
+  background: var(--color-carbon);
+  color: var(--color-paper-white);
+  border-color: var(--color-carbon);
 }
 
 .project-link {
