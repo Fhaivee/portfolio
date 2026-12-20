@@ -852,6 +852,16 @@ button, a[href] {
   animation: mesh-flow 1.4s linear infinite;
 }
 
+[data-theme="dark"] .topo-mesh-line {
+  stroke: #f5f5f7;
+}
+
+[data-theme="dark"] .topo-mesh-dot {
+  fill: #f5f5f7;
+  stroke: #000000;
+  stroke-width: 1;
+}
+
 @keyframes mesh-flow {
   from { stroke-dashoffset: 22; }
   to { stroke-dashoffset: 0; }
