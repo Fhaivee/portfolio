@@ -1020,6 +1020,46 @@ button, a[href] {
   line-height: 1.5;
 }
 
+.certs-block {
+  margin-top: 40px;
+}
+
+.certs-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.cert-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 24px;
+  border: var(--border-ink);
+  border-radius: var(--radius-card);
+  color: var(--color-carbon);
+  transition: transform 0.15s ease;
+}
+
+.cert-card:hover {
+  transform: translateY(-2px);
+}
+
+.cert-issuer {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.cert-title {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
 /* ===========================================
    CONTACT
    =========================================== */
@@ -1129,7 +1169,8 @@ button, a[href] {
   .infra-layers,
   .projects-list,
   .contact-channels,
-  .timeline {
+  .timeline,
+  .certs-grid {
     grid-template-columns: 1fr;
   }
 }
