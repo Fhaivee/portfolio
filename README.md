@@ -7,7 +7,7 @@ Personal portfolio website for **Achmad Zulfi Fahmi** (D4 Teknik Multimedia dan 
 ## Features
 
 - **Slush pastel theme:** flat solid color bands, crisp `1px` outlines, pill navigation, scrolling marquee, subtle CSS floating ribbons/stickers, zero gradients, and zero box shadows.
-- **Light & dark mode:** follows the browser's `prefers-color-scheme` by default with a persistent navbar toggle.
+- **Light & dark mode:** defaults to light mode with a persistent navbar toggle.
 - **Homelab topology:** inline SVG diagram showing campus host, home LAN switch, and encrypted Tailscale mesh routing.
 - **Projects:** Homelab Server Environment, **Switch File Converter** ([convert.fhaive.online](https://convert.fhaive.online)), and [9rkeys-gateway (MAG)](https://github.com/Fhaivee/9rkeys-gateway) ([router.fhaive.online](https://router.fhaive.online)).
 - **Experience & credentials:** organizational/research timeline plus linked certificates (LPPI DIGDAYA, IC2IE 2026, Duta GenRe Kota Depok 2025, Hi Campus 2026, Cisco NetAcad CCNA ITN & SRWE).

@@ -6,7 +6,6 @@
 
 document.addEventListener('DOMContentLoaded', () => {
   const themeToggle = document.getElementById('theme-toggle');
-  const systemDark = window.matchMedia('(prefers-color-scheme: dark)');
 
   function applyTheme(theme) {
     document.documentElement.setAttribute('data-theme', theme);
@@ -15,8 +14,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 
-  const savedTheme = localStorage.getItem('theme');
-  applyTheme(savedTheme || (systemDark.matches ? 'dark' : 'light'));
+  applyTheme(localStorage.getItem('theme') === 'dark' ? 'dark' : 'light');
 
   if (themeToggle) {
     themeToggle.addEventListener('click', () => {
@@ -25,12 +23,6 @@ document.addEventListener('DOMContentLoaded', () => {
       applyTheme(next);
     });
   }
-
-  systemDark.addEventListener('change', (e) => {
-    if (!localStorage.getItem('theme')) {
-      applyTheme(e.matches ? 'dark' : 'light');
-    }
-  });
 
   const navbar = document.querySelector('.navbar');
   const navLinks = document.querySelectorAll('.nav-links a');
