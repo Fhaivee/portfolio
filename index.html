@@ -8,28 +8,28 @@
   <meta name="author" content="Achmad Zulfi Fahmi">
   <title>Zulfi: Homelab &amp; Networking</title>
 
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><rect width='40' height='40' rx='8' fill='%237c3aed'/><text x='50%25' y='56%25' font-family='monospace' font-size='24' font-weight='900' fill='white' text-anchor='middle' dominant-baseline='middle'>F</text></svg>">
-
-  <!-- FOUC prevention: apply saved theme before first paint (R-34) -->
-  <script>
-    (function() {
-      var saved = localStorage.getItem('theme');
-      if (saved === 'light') {
-        document.documentElement.setAttribute('data-theme', 'light');
-      }
-    })();
-  </script>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><circle cx='20' cy='20' r='19' fill='%23ffffff' stroke='%23000000' stroke-width='2'/><text x='50%25' y='54%25' font-family='sans-serif' font-size='22' font-weight='900' fill='%23000000' text-anchor='middle' dominant-baseline='middle'>F</text></svg>">
 
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
+  <!-- TOP MARQUEE STRIP -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>HOMELAB &middot; NETWORKING &middot; LINUX &middot; TAILSCALE MESH &middot; CTF &middot; PNJ DEPOK &middot; </span>
+      <span>HOMELAB &middot; NETWORKING &middot; LINUX &middot; TAILSCALE MESH &middot; CTF &middot; PNJ DEPOK &middot; </span>
+      <span>HOMELAB &middot; NETWORKING &middot; LINUX &middot; TAILSCALE MESH &middot; CTF &middot; PNJ DEPOK &middot; </span>
+      <span>HOMELAB &middot; NETWORKING &middot; LINUX &middot; TAILSCALE MESH &middot; CTF &middot; PNJ DEPOK &middot; </span>
+    </div>
+  </div>
+
   <!-- NAVIGATION -->
   <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
     <div class="container">
       <a href="#home" class="nav-logo" aria-label="Back to top">
-        <div class="logo-icon" aria-hidden="true">F</div>
-        <span>Zulfi</span>
+        <span class="logo-icon" aria-hidden="true">F</span>
+        <span class="logo-text">ZULFI</span>
       </a>
       <ul class="nav-links" id="nav-links" role="list">
         <li><a href="#home" class="active">Home</a></li>
@@ -40,53 +40,59 @@
         <li><a href="#contact">Contact</a></li>
       </ul>
       <div class="nav-actions">
-        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle light or dark theme" title="Toggle theme">
-          <span class="theme-icon-dark" aria-hidden="true">☀️</span>
-          <span class="theme-icon-light" aria-hidden="true">🌙</span>
-        </button>
+        <a href="#contact" class="nav-cta">Say Hi</a>
         <button class="mobile-toggle" id="mobile-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
-          <span aria-hidden="true"></span>
-          <span aria-hidden="true"></span>
-          <span aria-hidden="true"></span>
+          <span aria-hidden="true">+</span>
         </button>
       </div>
     </div>
   </nav>
 
   <!-- HERO -->
-  <section class="hero" id="home">
-    <canvas id="hero-network-canvas" class="hero-canvas" aria-hidden="true"></canvas>
-    <div class="container">
+  <section class="hero band-sky" id="home">
+    <!-- Decorative Electric Blue Ribbon (Slush signature motif) -->
+    <svg class="ribbon-bg hero-ribbon" viewBox="0 0 1440 520" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M-80,360 C180,80 420,480 740,220 C1020,-10 1240,340 1520,120" fill="none" stroke="#000000" stroke-width="112" stroke-linecap="round"/>
+      <path d="M-80,360 C180,80 420,480 740,220 C1020,-10 1240,340 1520,120" fill="none" stroke="#4da2ff" stroke-width="106" stroke-linecap="round"/>
+      <path d="M-80,360 C180,80 420,480 740,220 C1020,-10 1240,340 1520,120" fill="none" stroke="#dceeff" stroke-width="16" stroke-linecap="round" opacity="0.28" transform="translate(0,-24)"/>
+    </svg>
+
+    <div class="container hero-inner">
       <header class="hero-content">
-        <div class="hero-prompt-label" aria-hidden="true">
-          <span class="prompt-user">fhaive</span><span class="prompt-at">@</span><span class="prompt-host">celery</span><span class="prompt-colon">:</span><span class="prompt-path">~</span><span class="prompt-char">$</span> whoami
-        </div>
-        <h1 class="hero-name">
-          Achmad Zulfi<br>
-          <span class="text-cyan">Fahmi</span>
+        <!-- Floating sticker chips -->
+        <span class="sticker sticker-ember hero-sticker-1" aria-hidden="true">PNJ TMJ</span>
+        <span class="sticker sticker-sunburst hero-sticker-2" aria-hidden="true">ARCH LINUX</span>
+        <span class="sticker sticker-mint hero-sticker-3" aria-hidden="true">MESH OK</span>
+
+        <h1 class="hero-display">
+          ACHMAD<br>
+          ZULFI<br>
+          FAHMI
         </h1>
+
         <p class="hero-title">D4 Teknik Multimedia dan Jaringan &middot; PNJ</p>
         <p class="hero-desc">
           Building resilient self-hosted infrastructure across campus and home lab environments.
           Connecting server stacks, workstations, and mobile nodes with WireGuard-based
           mesh overlays and edge tunnels. Active in robotics research and community leadership across Depok.
         </p>
+
         <div class="hero-buttons">
           <a href="#homelab" class="btn btn-primary">See the homelab</a>
           <a href="#experience" class="btn btn-outline">Experience</a>
         </div>
 
         <div class="hero-interests">
-          <span class="interest-tag">Linux</span>
-          <span class="interest-tag">Networking</span>
-          <span class="interest-tag">Homelab</span>
-          <span class="interest-tag">Tailscale</span>
-          <span class="interest-tag">CTF</span>
-          <span class="interest-tag">Docker</span>
+          <span class="interest-tag tag-lavender">Linux</span>
+          <span class="interest-tag tag-mint">Networking</span>
+          <span class="interest-tag tag-sunburst">Homelab</span>
+          <span class="interest-tag tag-white">Tailscale</span>
+          <span class="interest-tag tag-ember">CTF</span>
+          <span class="interest-tag tag-violet">Docker</span>
         </div>
       </header>
 
-      <!-- TERMINAL MOCK (R-06: client-side mock only, no eval, safe data) -->
+      <!-- TERMINAL MOCK (safe client-side preview) -->
       <aside class="hero-terminal" aria-label="System status terminal preview">
         <div class="terminal-bar">
           <span class="terminal-dot red" aria-hidden="true"></span>
@@ -99,19 +105,19 @@
           <div class="terminal-output t-dim">Linux 6.8.0-arch1 x86_64 GNU/Linux</div>
           <div class="terminal-line"><span class="t-prompt">$</span> <span class="t-cmd">fastfetch --pipe false</span></div>
           <div class="terminal-output">
-            <span class="t-cyan">OS:</span> Arch Linux x86_64<br>
-            <span class="t-cyan">Host:</span> ThinkPad T480<br>
-            <span class="t-cyan">Kernel:</span> Linux 6.8<br>
-            <span class="t-cyan">Uptime:</span> 14 days, 6 hours<br>
-            <span class="t-cyan">Shell:</span> zsh 5.9<br>
-            <span class="t-cyan">WM:</span> GNOME 47 (Wayland)
+            <span class="t-key">OS:</span> Arch Linux x86_64<br>
+            <span class="t-key">Host:</span> ThinkPad T480<br>
+            <span class="t-key">Kernel:</span> Linux 6.8<br>
+            <span class="t-key">Uptime:</span> 14 days, 6 hours<br>
+            <span class="t-key">Shell:</span> zsh 5.9<br>
+            <span class="t-key">WM:</span> GNOME 47 (Wayland)
           </div>
           <div class="terminal-line"><span class="t-prompt">$</span> <span class="t-cmd">docker compose ps --format &quot;table {{.Service}}\t{{.Status}}&quot;</span></div>
           <div class="terminal-output">
             <span class="t-dim">SERVICE       STATUS</span><br>
-            portfolio     <span class="t-green">running (healthy)</span><br>
-            monitoring    <span class="t-green">running (healthy)</span><br>
-            vault         <span class="t-green">running</span>
+            portfolio     <span class="t-ok">running (healthy)</span><br>
+            monitoring    <span class="t-ok">running (healthy)</span><br>
+            vault         <span class="t-ok">running</span>
           </div>
           <div class="terminal-line"><span class="t-prompt">$</span> <span class="t-cursor">_</span></div>
         </div>
@@ -119,9 +125,10 @@
     </div>
   </section>
 
-  <!-- ABOUT -->
+  <!-- MAIN -->
   <main>
-  <section class="section-block" id="about">
+  <!-- ABOUT -->
+  <section class="section-block band-white" id="about">
     <div class="container">
       <div class="about-layout">
         <div class="about-photo-col">
@@ -129,18 +136,18 @@
             <img src="assets/profile.jpg" alt="Achmad Zulfi Fahmi" width="1200" height="1600" loading="lazy">
           </div>
           <div class="about-meta">
-            <div class="meta-row"><span class="meta-k">Location:</span> <span class="meta-v">Depok, Indonesia</span></div>
-            <div class="meta-row"><span class="meta-k">Campus:</span> <span class="meta-v">PNJ (TMJ 3B)</span></div>
-            <div class="meta-row"><span class="meta-k">Focus:</span> <span class="meta-v">Systems &amp; Network</span></div>
+            <div class="meta-row"><span class="meta-k">Location</span> <span class="meta-v">Depok, Indonesia</span></div>
+            <div class="meta-row"><span class="meta-k">Campus</span> <span class="meta-v">PNJ (TMJ 3B)</span></div>
+            <div class="meta-row"><span class="meta-k">Focus</span> <span class="meta-v">Systems &amp; Network</span></div>
           </div>
         </div>
 
         <div class="about-text">
-          <span class="section-tag" aria-hidden="true">01 // IDENTITY</span>
-          <h2 class="section-heading">About me</h2>
+          <span class="section-tag tag-lavender">01 // IDENTITY</span>
+          <h2 class="section-heading">ABOUT ME</h2>
           <p>
-            I'm a <strong class="text-cyan">D4 Teknik Multimedia dan Jaringan</strong> student
-            at <strong class="text-cyan">Politeknik Negeri Jakarta</strong> with a focus on
+            I'm a <strong>D4 Teknik Multimedia dan Jaringan</strong> student
+            at <strong>Politeknik Negeri Jakarta</strong> with a focus on
             systems administration, networking, and cybersecurity.
           </p>
           <p>
@@ -157,21 +164,21 @@
           </p>
 
           <div class="about-badges">
-            <div class="badge-item">
+            <div class="badge-item badge-mint">
               <div class="badge-icon" aria-hidden="true">🏠</div>
               <div class="badge-text">
                 <div class="badge-title">Self-Hoster</div>
                 <div class="badge-sub">Hybrid nodes, mesh VPN</div>
               </div>
             </div>
-            <div class="badge-item">
+            <div class="badge-item badge-sunburst">
               <div class="badge-icon" aria-hidden="true">🛡️</div>
               <div class="badge-text">
                 <div class="badge-title">CTF Competitor</div>
                 <div class="badge-sub">OSINT, Web, Crypto</div>
               </div>
             </div>
-            <div class="badge-item">
+            <div class="badge-item badge-lavender">
               <div class="badge-icon" aria-hidden="true">👥</div>
               <div class="badge-text">
                 <div class="badge-title">Community Leader</div>
@@ -185,117 +192,115 @@
   </section>
 
   <!-- HOMELAB -->
-  <section class="section-block bg-surface" id="homelab">
+  <section class="section-block band-concrete" id="homelab">
+    <svg class="ribbon-bg section-ribbon" viewBox="0 0 1440 240" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M-60,180 C280,20 620,220 960,80 C1220,-20 1380,140 1500,60" fill="none" stroke="#000000" stroke-width="84" stroke-linecap="round"/>
+      <path d="M-60,180 C280,20 620,220 960,80 C1220,-20 1380,140 1500,60" fill="none" stroke="#4da2ff" stroke-width="78" stroke-linecap="round"/>
+    </svg>
+
     <div class="container">
-      <span class="section-tag" aria-hidden="true">02 // ARCHITECTURE</span>
-      <h2 class="section-heading">Homelab infrastructure</h2>
+      <div class="section-header-wrap">
+        <span class="section-tag tag-sunburst">02 // ARCHITECTURE</span>
+        <h2 class="section-heading">HOMELAB</h2>
+        <span class="sticker sticker-violet section-sticker" aria-hidden="true">WIREGUARD</span>
+      </div>
       <p class="section-intro">
         Hybrid self-hosted infrastructure spanning campus server nodes, home switch networks, and cloud egress.
         Interconnected via encrypted Tailscale mesh without requiring multiple internal cascading routers.
       </p>
 
-      <!-- TOPOLOGY DIAGRAM (SVG: abstract role-based, zero private IP or ASN leakage) -->
+      <!-- TOPOLOGY DIAGRAM (flat solid fills, 1px black strokes, zero gradients) -->
       <div class="topology-wrapper" aria-label="Network topology diagram">
         <div class="topology-header">
           <span class="topology-dot" aria-hidden="true"></span>
           <span>HYBRID TOPOLOGY &middot; CAMPUS HOST + HOME SWITCH + MESH OVERLAY</span>
         </div>
         <svg class="topology-svg" viewBox="0 0 940 330" role="img" aria-label="Diagram showing campus host running Docker stacks, connecting via Tailscale mesh overlay to home switch LAN containing mini server and client devices, with VPS egress for web reachability">
-          <defs>
-            <linearGradient id="meshGrad" x1="0" y1="0" x2="1" y2="0">
-              <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.9"/>
-              <stop offset="50%" stop-color="#00e5ff" stop-opacity="0.9"/>
-              <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.9"/>
-            </linearGradient>
-          </defs>
+          <!-- Zone backgrounds (flat pastel fills, solid 1px black outlines) -->
+          <rect x="20" y="30" width="260" height="270" rx="20" fill="#e9ccff" stroke="#000000" stroke-width="1.5"/>
+          <text x="38" y="56" class="topo-zone-tag">ZONE 01: CAMPUS (PNJ)</text>
 
-          <!-- Zone backgrounds -->
-          <rect x="20" y="30" width="260" height="270" rx="12" fill="rgba(139,92,246,0.04)" stroke="rgba(139,92,246,0.25)" stroke-dasharray="6,4"/>
-          <text x="35" y="55" class="topo-zone-tag" fill="#8b5cf6">ZONE 01: CAMPUS (PNJ)</text>
+          <rect x="340" y="30" width="260" height="270" rx="20" fill="#dceeff" stroke="#000000" stroke-width="1.5"/>
+          <text x="358" y="56" class="topo-zone-tag">ZONE 02: HOME LAN</text>
 
-          <rect x="340" y="30" width="260" height="270" rx="12" fill="rgba(0,229,255,0.04)" stroke="rgba(0,229,255,0.25)" stroke-dasharray="6,4"/>
-          <text x="355" y="55" class="topo-zone-tag" fill="#00e5ff">ZONE 02: HOME LAN</text>
-
-          <rect x="660" y="30" width="260" height="270" rx="12" fill="rgba(16,185,129,0.04)" stroke="rgba(16,185,129,0.25)" stroke-dasharray="6,4"/>
-          <text x="675" y="55" class="topo-zone-tag" fill="#10b981">ZONE 03: TRANSIT &amp; EGRESS</text>
+          <rect x="660" y="30" width="260" height="270" rx="20" fill="#55db9c" stroke="#000000" stroke-width="1.5"/>
+          <text x="678" y="56" class="topo-zone-tag">ZONE 03: TRANSIT &amp; EGRESS</text>
 
           <!-- Zone 1: Campus Celery Host -->
           <g class="topo-node">
-            <rect x="50" y="80" width="200" height="85" rx="8" class="topo-box" stroke="#8b5cf6"/>
+            <rect x="50" y="80" width="200" height="85" rx="16" class="topo-box"/>
             <text x="150" y="108" class="topo-title">Campus Host</text>
             <text x="150" y="126" class="topo-sub">Celery Server &middot; Linux</text>
-            <text x="150" y="146" class="topo-badge violet">OUTBOUND TAILSCALE</text>
+            <text x="150" y="146" class="topo-badge">OUTBOUND TAILSCALE</text>
           </g>
 
           <!-- Campus Docker stacks -->
           <g class="topo-node">
-            <rect x="50" y="190" width="95" height="42" rx="6" class="topo-stack"/>
+            <rect x="50" y="190" width="95" height="42" rx="12" class="topo-stack"/>
             <text x="97" y="215" class="topo-stack-text">Core Services</text>
           </g>
           <g class="topo-node">
-            <rect x="155" y="190" width="95" height="42" rx="6" class="topo-stack"/>
+            <rect x="155" y="190" width="95" height="42" rx="12" class="topo-stack"/>
             <text x="202" y="215" class="topo-stack-text">Monitoring</text>
           </g>
-          <path d="M 100 165 L 100 190" stroke="#8b5cf6" stroke-width="1.5" fill="none"/>
-          <path d="M 200 165 L 200 190" stroke="#8b5cf6" stroke-width="1.5" fill="none"/>
+          <path d="M 100 165 L 100 190" stroke="#000000" stroke-width="1.5" fill="none"/>
+          <path d="M 200 165 L 200 190" stroke="#000000" stroke-width="1.5" fill="none"/>
 
-          <!-- Zone 2: Home Network (ISP Router -> Switch -> Mini Server + Devices) -->
+          <!-- Zone 2: Home Network -->
           <g class="topo-node">
-            <rect x="370" y="75" width="200" height="48" rx="8" class="topo-box" stroke="#00e5ff"/>
+            <rect x="370" y="75" width="200" height="48" rx="14" class="topo-box"/>
             <text x="470" y="98" class="topo-title">ISP Gateway</text>
             <text x="470" y="112" class="topo-sub">Home Main Router</text>
           </g>
 
-          <path d="M 470 123 L 470 148" stroke="#00e5ff" stroke-width="2" fill="none"/>
+          <path d="M 470 123 L 470 148" stroke="#000000" stroke-width="1.5" fill="none"/>
 
           <g class="topo-node">
-            <rect x="370" y="148" width="200" height="48" rx="8" class="topo-box active" stroke="#00e5ff"/>
+            <rect x="370" y="148" width="200" height="48" rx="14" class="topo-box topo-box-highlight"/>
             <text x="470" y="171" class="topo-title">Unmanaged Switch</text>
             <text x="470" y="185" class="topo-sub">Gigabit Layer 2 Distribution</text>
           </g>
 
-          <!-- Branch to Mini Server -->
-          <path d="M 420 196 L 420 225" stroke="#00e5ff" stroke-width="2" fill="none"/>
+          <path d="M 420 196 L 420 225" stroke="#000000" stroke-width="1.5" fill="none"/>
           <g class="topo-node">
-            <rect x="365" y="225" width="105" height="56" rx="6" class="topo-stack"/>
+            <rect x="365" y="225" width="105" height="56" rx="12" class="topo-stack"/>
             <text x="417" y="248" class="topo-title" font-size="11">Mini Server</text>
             <text x="417" y="266" class="topo-badge">HOMELAB NODE</text>
           </g>
 
-          <!-- Branch to Workstation / Client Devices -->
-          <path d="M 520 196 L 520 225" stroke="#00e5ff" stroke-width="2" fill="none"/>
+          <path d="M 520 196 L 520 225" stroke="#000000" stroke-width="1.5" fill="none"/>
           <g class="topo-node">
-            <rect x="480" y="225" width="105" height="56" rx="6" class="topo-stack"/>
+            <rect x="480" y="225" width="105" height="56" rx="12" class="topo-stack"/>
             <text x="532" y="248" class="topo-title" font-size="11">Client Devices</text>
             <text x="532" y="264" class="topo-sub" font-size="9">PC &middot; Laptop &middot; Phone</text>
           </g>
 
           <!-- Zone 3: Transit overlay & Egress -->
           <g class="topo-node">
-            <rect x="690" y="80" width="200" height="75" rx="8" class="topo-box" stroke="#10b981"/>
+            <rect x="690" y="80" width="200" height="75" rx="16" class="topo-box"/>
             <text x="790" y="108" class="topo-title">Tailscale Mesh</text>
             <text x="790" y="126" class="topo-sub">WireGuard Encrypted Fabric</text>
-            <text x="790" y="144" class="topo-badge green">P2P TUNNELS</text>
+            <text x="790" y="144" class="topo-badge">P2P TUNNELS</text>
           </g>
 
-          <path d="M 790 155 L 790 190" stroke="#10b981" stroke-width="2" fill="none"/>
+          <path d="M 790 155 L 790 190" stroke="#000000" stroke-width="1.5" fill="none"/>
 
           <g class="topo-node">
-            <rect x="690" y="190" width="200" height="75" rx="8" class="topo-box" stroke="#10b981"/>
+            <rect x="690" y="190" width="200" height="75" rx="16" class="topo-box"/>
             <text x="790" y="218" class="topo-title">VPS Egress Node</text>
             <text x="790" y="236" class="topo-sub">Reverse Proxy &middot; SSL Edge</text>
             <text x="790" y="254" class="topo-ip">fhaive.online</text>
           </g>
 
-          <!-- Inter-Zone Mesh Bridges (Dashed curved lines connecting nodes to Tailscale overlay) -->
-          <path d="M 250 120 C 290 100, 310 90, 690 105" stroke="url(#meshGrad)" stroke-width="2" stroke-dasharray="5,4" fill="none"/>
-          <path d="M 470 245 C 570 290, 630 180, 690 135" stroke="url(#meshGrad)" stroke-width="1.8" stroke-dasharray="5,4" fill="none"/>
+          <!-- Inter-Zone Mesh Bridges (solid flat black dashed lines) -->
+          <path d="M 250 120 C 290 100, 310 90, 690 105" stroke="#000000" stroke-width="2" stroke-dasharray="6,5" fill="none"/>
+          <path d="M 470 245 C 570 290, 630 180, 690 135" stroke="#000000" stroke-width="2" stroke-dasharray="6,5" fill="none"/>
         </svg>
       </div>
 
-      <!-- Detail cards reflecting the actual architecture -->
+      <!-- Detail cards -->
       <div class="infra-layers">
-        <article class="infra-layer layer-violet">
+        <article class="infra-layer card-lavender">
           <div class="layer-num" aria-hidden="true">COMPONENT 01</div>
           <h3 class="layer-title">Campus server host (PNJ)</h3>
           <p>
@@ -310,7 +315,7 @@
           </div>
         </article>
 
-        <article class="infra-layer layer-cyan">
+        <article class="infra-layer card-sky">
           <div class="layer-num" aria-hidden="true">COMPONENT 02</div>
           <h3 class="layer-title">Home LAN switch distribution</h3>
           <p>
@@ -325,7 +330,7 @@
           </div>
         </article>
 
-        <article class="infra-layer layer-green">
+        <article class="infra-layer card-mint">
           <div class="layer-num" aria-hidden="true">COMPONENT 03</div>
           <h3 class="layer-title">Encrypted mesh &amp; VPS egress</h3>
           <p>
@@ -353,17 +358,20 @@
   </section>
 
   <!-- PROJECTS -->
-  <section class="section-block" id="projects">
+  <section class="section-block band-sky" id="projects">
     <div class="container">
-      <span class="section-tag" aria-hidden="true">03 // CODE &amp; BUILDS</span>
-      <h2 class="section-heading">Featured projects</h2>
+      <div class="section-header-wrap">
+        <span class="section-tag tag-ember">03 // CODE &amp; BUILDS</span>
+        <h2 class="section-heading">PROJECTS</h2>
+        <span class="sticker sticker-mint section-sticker" aria-hidden="true">SHIPPED</span>
+      </div>
       <p class="section-intro">Selected work across operating systems, systems architecture, and security tooling.</p>
 
       <div class="projects-list">
         <!-- Project 1: Homelab -->
-        <article class="project-item project-homelab">
+        <article class="project-item">
           <div class="project-header">
-            <span class="project-cat">INFRASTRUCTURE</span>
+            <span class="project-cat tag-mint">INFRASTRUCTURE</span>
             <span class="project-status">ACTIVE</span>
           </div>
           <div class="project-body">
@@ -386,10 +394,10 @@
         </article>
 
         <!-- Project 2: Zulvi Linux -->
-        <article class="project-item project-linux">
+        <article class="project-item">
           <div class="project-header">
-            <span class="project-cat">OPERATING SYSTEMS</span>
-            <span class="project-status">ACADEMIC CAPSTONE</span>
+            <span class="project-cat tag-lavender">OPERATING SYSTEMS</span>
+            <span class="project-status">CAPSTONE</span>
           </div>
           <div class="project-body">
             <h3>Zulvi Linux</h3>
@@ -411,9 +419,9 @@
         </article>
 
         <!-- Project 3: SI-CAKAP -->
-        <article class="project-item project-security">
+        <article class="project-item">
           <div class="project-header">
-            <span class="project-cat">SECURITY CONCEPT</span>
+            <span class="project-cat tag-sunburst">SECURITY CONCEPT</span>
             <span class="project-status">PROTOTYPE</span>
           </div>
           <div class="project-body">
@@ -439,131 +447,111 @@
   </section>
 
   <!-- EXPERIENCE -->
-  <section class="section-block bg-surface" id="experience">
+  <section class="section-block band-white" id="experience">
     <div class="container">
-      <span class="section-tag" aria-hidden="true">04 // LEADERSHIP &amp; ROLES</span>
-      <h2 class="section-heading">Experience &amp; contributions</h2>
+      <div class="section-header-wrap">
+        <span class="section-tag tag-violet">04 // LEADERSHIP &amp; ROLES</span>
+        <h2 class="section-heading">EXPERIENCE</h2>
+      </div>
       <p class="section-intro">Academic activities, technical research, and public leadership roles.</p>
 
       <div class="timeline">
-        <!-- Entry 1: IC2IE 2026 -->
-        <article class="timeline-entry">
-          <div class="timeline-marker" aria-hidden="true"></div>
-          <div class="timeline-card">
-            <header class="timeline-head">
-              <time class="timeline-date">September 2026</time>
-              <span class="timeline-badge">CONFERENCE</span>
-            </header>
-            <h3 class="timeline-title">Student Committee</h3>
-            <p class="timeline-org">9th International Conference of Computer and Informatics Engineering (IC2IE 2026) &middot; Depok</p>
-            <p class="timeline-desc">
-              Organized technical session operations, equipment logistics, and international
-              speaker readiness for the IEEE/academic informatics conference held in Depok.
-            </p>
-          </div>
+        <article class="timeline-card">
+          <header class="timeline-head">
+            <time class="timeline-date">September 2026</time>
+            <span class="timeline-badge tag-ember">CONFERENCE</span>
+          </header>
+          <h3 class="timeline-title">Student Committee</h3>
+          <p class="timeline-org">9th International Conference of Computer and Informatics Engineering (IC2IE 2026) &middot; Depok</p>
+          <p class="timeline-desc">
+            Organized technical session operations, equipment logistics, and international
+            speaker readiness for the IEEE/academic informatics conference held in Depok.
+          </p>
         </article>
 
-        <!-- Entry 2: MPM PNJ -->
-        <article class="timeline-entry">
-          <div class="timeline-marker" aria-hidden="true"></div>
-          <div class="timeline-card">
-            <header class="timeline-head">
-              <time class="timeline-date">February 2026 &ndash; present</time>
-              <span class="timeline-badge">COUNCIL</span>
-            </header>
-            <h3 class="timeline-title">Kominfo Division Member</h3>
-            <p class="timeline-org">Majelis Permusyawaratan Mahasiswa (MPM PNJ)</p>
-            <p class="timeline-desc">
-              Directing media publication, press releases, documentation, and video editing
-              workflows for the student council's official communications wing.
-            </p>
-          </div>
+        <article class="timeline-card">
+          <header class="timeline-head">
+            <time class="timeline-date">February 2026 &ndash; present</time>
+            <span class="timeline-badge tag-lavender">COUNCIL</span>
+          </header>
+          <h3 class="timeline-title">Kominfo Division Member</h3>
+          <p class="timeline-org">Majelis Permusyawaratan Mahasiswa (MPM PNJ)</p>
+          <p class="timeline-desc">
+            Directing media publication, press releases, documentation, and video editing
+            workflows for the student council's official communications wing.
+          </p>
         </article>
 
-        <!-- Entry 3: GenRe -->
-        <article class="timeline-entry">
-          <div class="timeline-marker" aria-hidden="true"></div>
-          <div class="timeline-card">
-            <header class="timeline-head">
-              <time class="timeline-date">2025 &ndash; present</time>
-              <span class="timeline-badge">ADVOCACY</span>
-            </header>
-            <h3 class="timeline-title">Duta GenRe Bojongsari &amp; Finalist Depok</h3>
-            <p class="timeline-org">BKKBN &middot; Generasi Berencana</p>
-            <p class="timeline-desc">
-              Elected Duta GenRe Putra Kecamatan Bojongsari 2025; advanced as Finalist in the
-              Duta GenRe Kota Depok 2025 city-wide selection. Currently elected and serving
-              as Treasurer for Forum GenRe Kecamatan Bojongsari.
-            </p>
-          </div>
+        <article class="timeline-card">
+          <header class="timeline-head">
+            <time class="timeline-date">2025 &ndash; present</time>
+            <span class="timeline-badge tag-sunburst">ADVOCACY</span>
+          </header>
+          <h3 class="timeline-title">Duta GenRe Bojongsari &amp; Finalist Depok</h3>
+          <p class="timeline-org">BKKBN &middot; Generasi Berencana</p>
+          <p class="timeline-desc">
+            Elected Duta GenRe Putra Kecamatan Bojongsari 2025; advanced as Finalist in the
+            Duta GenRe Kota Depok 2025 city-wide selection. Currently elected and serving
+            as Treasurer for Forum GenRe Kecamatan Bojongsari.
+          </p>
         </article>
 
-        <!-- Entry 4: Robotik TMJ -->
-        <article class="timeline-entry">
-          <div class="timeline-marker" aria-hidden="true"></div>
-          <div class="timeline-card">
-            <header class="timeline-head">
-              <time class="timeline-date">August 18, 2025 &ndash; present</time>
-              <span class="timeline-badge">RESEARCH</span>
-            </header>
-            <h3 class="timeline-title">Research Division Member</h3>
-            <p class="timeline-org">Tim Robotik TMJ Politeknik Negeri Jakarta</p>
-            <p class="timeline-desc">
-              Active researcher investigating embedded hardware and intelligent dispatching.
-              Contributed technical implementations to the Smart Flood Monitoring telemetry
-              system and the Smart Scheduling research project.
-            </p>
-          </div>
+        <article class="timeline-card">
+          <header class="timeline-head">
+            <time class="timeline-date">August 18, 2025 &ndash; present</time>
+            <span class="timeline-badge tag-mint">RESEARCH</span>
+          </header>
+          <h3 class="timeline-title">Research Division Member</h3>
+          <p class="timeline-org">Tim Robotik TMJ Politeknik Negeri Jakarta</p>
+          <p class="timeline-desc">
+            Active researcher investigating embedded hardware and intelligent dispatching.
+            Contributed technical implementations to the Smart Flood Monitoring telemetry
+            system and the Smart Scheduling research project.
+          </p>
         </article>
 
-        <!-- Entry 5: Olim PNJ -->
-        <article class="timeline-entry">
-          <div class="timeline-marker" aria-hidden="true"></div>
-          <div class="timeline-card">
-            <header class="timeline-head">
-              <time class="timeline-date">2025</time>
-              <span class="timeline-badge">LOGISTICS</span>
-            </header>
-            <h3 class="timeline-title">Production Committee Member</h3>
-            <p class="timeline-org">Olimpiade Politeknik Negeri Jakarta</p>
-            <p class="timeline-desc">
-              Coordinated production infrastructure, stage hardware, electrical safety,
-              and equipment readiness for the polytechnic-wide sports and academic games.
-            </p>
-          </div>
+        <article class="timeline-card">
+          <header class="timeline-head">
+            <time class="timeline-date">2025</time>
+            <span class="timeline-badge tag-sky">LOGISTICS</span>
+          </header>
+          <h3 class="timeline-title">Production Committee Member</h3>
+          <p class="timeline-org">Olimpiade Politeknik Negeri Jakarta</p>
+          <p class="timeline-desc">
+            Coordinated production infrastructure, stage hardware, electrical safety,
+            and equipment readiness for the polytechnic-wide sports and academic games.
+          </p>
         </article>
 
-        <!-- Entry 6: PNJ Student -->
-        <article class="timeline-entry">
-          <div class="timeline-marker" aria-hidden="true"></div>
-          <div class="timeline-card">
-            <header class="timeline-head">
-              <time class="timeline-date">2024 &ndash; present</time>
-              <span class="timeline-badge">ACADEMIC</span>
-            </header>
-            <h3 class="timeline-title">D4 Teknik Multimedia dan Jaringan</h3>
-            <p class="timeline-org">Politeknik Negeri Jakarta</p>
-            <p class="timeline-desc">
-              Enrolled in applied network engineering. Core coursework covers routing and switching,
-              enterprise server administration, multimedia protocols, and practical network penetration testing.
-            </p>
-          </div>
+        <article class="timeline-card">
+          <header class="timeline-head">
+            <time class="timeline-date">2024 &ndash; present</time>
+            <span class="timeline-badge tag-violet">ACADEMIC</span>
+          </header>
+          <h3 class="timeline-title">D4 Teknik Multimedia dan Jaringan</h3>
+          <p class="timeline-org">Politeknik Negeri Jakarta</p>
+          <p class="timeline-desc">
+            Enrolled in applied network engineering. Core coursework covers routing and switching,
+            enterprise server administration, multimedia protocols, and practical network penetration testing.
+          </p>
         </article>
       </div>
     </div>
   </section>
 
   <!-- CONTACT -->
-  <section class="section-block" id="contact">
+  <section class="section-block band-concrete" id="contact">
     <div class="container">
-      <span class="section-tag" aria-hidden="true">05 // REACH OUT</span>
-      <h2 class="section-heading">Get in touch</h2>
+      <div class="section-header-wrap">
+        <span class="section-tag tag-mint">05 // REACH OUT</span>
+        <h2 class="section-heading">GET IN TOUCH</h2>
+      </div>
       <p class="section-intro">
         Open for collaborations in self-hosted infrastructure, network design, CTF squads, or academic research.
       </p>
 
       <div class="contact-channels">
-        <a href="mailto:chmdzlf@gmail.com" class="contact-card">
+        <a href="mailto:chmdzlf@gmail.com" class="contact-card card-sunburst">
           <div class="contact-card-icon" aria-hidden="true">📧</div>
           <div class="contact-card-content">
             <span class="contact-type">DIRECT EMAIL</span>
@@ -572,7 +560,7 @@
           </div>
         </a>
 
-        <a href="https://github.com/Fhaivee" target="_blank" rel="noopener" class="contact-card">
+        <a href="https://github.com/Fhaivee" target="_blank" rel="noopener" class="contact-card card-white">
           <div class="contact-card-icon" aria-hidden="true">🐙</div>
           <div class="contact-card-content">
             <span class="contact-type">GITHUB PROFILE</span>
@@ -581,7 +569,7 @@
           </div>
         </a>
 
-        <a href="https://www.linkedin.com/in/achmad-fahmi-9678a338a/" target="_blank" rel="noopener" class="contact-card">
+        <a href="https://www.linkedin.com/in/achmad-fahmi-9678a338a/" target="_blank" rel="noopener" class="contact-card card-lavender">
           <div class="contact-card-icon" aria-hidden="true">💼</div>
           <div class="contact-card-content">
             <span class="contact-type">LINKEDIN</span>
@@ -599,8 +587,8 @@
     <div class="container">
       <div class="footer-inner">
         <div class="footer-meta">
-          <span class="footer-host">CELERY NODE &middot; CAMPUS PNJ &middot; DOCKER</span>
-          <span class="footer-status">TAILSCALE MESH ACTIVE</span>
+          <span>CELERY NODE &middot; CAMPUS PNJ &middot; DOCKER</span>
+          <span class="footer-pill">TAILSCALE MESH ACTIVE</span>
         </div>
         <p class="footer-copy">
           Designed &amp; maintained by <strong>Achmad Zulfi Fahmi</strong> &middot; 2026. Self-hosted on Linux.
@@ -609,7 +597,6 @@
     </div>
   </footer>
 
-  <script src="js/network.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>
