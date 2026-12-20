@@ -30,11 +30,21 @@
   --radius-pill: 1600px;
   --radius-card: 24px;
   --radius-card-lg: 32px;
-  --border-ink: 1px solid #000000;
+  --border-ink: 1px solid var(--color-carbon);
+  --sticker-ink: #000000;
 
   /* Layout */
   --container-max: 1360px;
   --section-pad: 88px;
+}
+
+/* Dark theme (Slush sticker-on-dark-paper — follows browser or toggle) */
+[data-theme="dark"] {
+  --color-carbon: #f5f5f7;
+  --color-paper-white: #121216;
+  --color-sky-wash: #142238;
+  --color-concrete-gray: #1c1c22;
+  --color-soft-mist: #262630;
 }
 
 /* Base reset */
@@ -108,27 +118,27 @@ button, a[href] {
 }
 
 /* Solid card wash helpers */
-.card-white { background-color: var(--color-paper-white); }
-.card-sky { background-color: var(--color-sky-wash); }
-.card-mint { background-color: var(--color-mint-pop); }
-.card-lavender { background-color: var(--color-lavender); }
-.card-sunburst { background-color: var(--color-sunburst); }
+.card-white { background-color: var(--color-paper-white); color: var(--color-carbon); }
+.card-sky { background-color: var(--color-sky-wash); color: var(--color-carbon); }
+.card-mint { background-color: var(--color-mint-pop); color: var(--sticker-ink); }
+.card-lavender { background-color: var(--color-lavender); color: var(--sticker-ink); }
+.card-sunburst { background-color: var(--color-sunburst); color: var(--sticker-ink); }
 
 /* Tag / sticker fill helpers */
 .tag-white { background-color: var(--color-paper-white); color: var(--color-carbon); }
 .tag-sky { background-color: var(--color-sky-wash); color: var(--color-carbon); }
-.tag-mint { background-color: var(--color-mint-pop); color: var(--color-carbon); }
-.tag-lavender { background-color: var(--color-lavender); color: var(--color-carbon); }
-.tag-sunburst { background-color: var(--color-sunburst); color: var(--color-carbon); }
-.tag-ember { background-color: var(--color-ember); color: var(--color-paper-white); }
-.tag-violet { background-color: var(--color-voltage-violet); color: var(--color-paper-white); }
+.tag-mint { background-color: var(--color-mint-pop); color: var(--sticker-ink); }
+.tag-lavender { background-color: var(--color-lavender); color: var(--sticker-ink); }
+.tag-sunburst { background-color: var(--color-sunburst); color: var(--sticker-ink); }
+.tag-ember { background-color: var(--color-ember); color: #ffffff; }
+.tag-violet { background-color: var(--color-voltage-violet); color: #ffffff; }
 
 /* ===========================================
    TOP MARQUEE STRIP
    =========================================== */
 .marquee {
-  background: var(--color-carbon);
-  color: var(--color-paper-white);
+  background: #000000;
+  color: #ffffff;
   border-bottom: var(--border-ink);
   overflow: hidden;
   white-space: nowrap;
@@ -266,6 +276,31 @@ button, a[href] {
   color: var(--color-carbon);
 }
 
+.theme-toggle {
+  width: 38px;
+  height: 38px;
+  border-radius: var(--radius-pill);
+  border: var(--border-ink);
+  background: var(--color-paper-white);
+  color: var(--color-carbon);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  line-height: 1;
+  transition: background-color 0.15s ease;
+}
+
+.theme-toggle:hover {
+  background: var(--color-sunburst);
+  color: #000000;
+}
+
+[data-theme="dark"] .theme-icon-light { display: none; }
+[data-theme="dark"] .theme-icon-dark { display: inline; }
+:root:not([data-theme="dark"]) .theme-icon-light { display: inline; }
+:root:not([data-theme="dark"]) .theme-icon-dark { display: none; }
+
 .mobile-toggle {
   display: none;
   width: 40px;
@@ -336,11 +371,11 @@ button, a[href] {
   will-change: transform;
 }
 
-.sticker-ember { background: var(--color-ember); color: var(--color-paper-white); }
-.sticker-sunburst { background: var(--color-sunburst); color: var(--color-carbon); }
-.sticker-mint { background: var(--color-mint-pop); color: var(--color-carbon); }
-.sticker-lavender { background: var(--color-lavender); color: var(--color-carbon); }
-.sticker-violet { background: var(--color-voltage-violet); color: var(--color-paper-white); }
+.sticker-ember { background: var(--color-ember); color: #ffffff; }
+.sticker-sunburst { background: var(--color-sunburst); color: #000000; }
+.sticker-mint { background: var(--color-mint-pop); color: #000000; }
+.sticker-lavender { background: var(--color-lavender); color: #000000; }
+.sticker-violet { background: var(--color-voltage-violet); color: #ffffff; }
 
 /* ===========================================
    HERO SECTION
@@ -500,12 +535,13 @@ button, a[href] {
 }
 
 .terminal-bar {
-  background: var(--color-carbon);
-  color: var(--color-paper-white);
+  background: #000000;
+  color: #ffffff;
   padding: 12px 18px;
   display: flex;
   align-items: center;
   gap: 8px;
+  border-bottom: var(--border-ink);
 }
 
 .terminal-dot {
@@ -543,6 +579,7 @@ button, a[href] {
 .t-key { font-weight: 700; }
 .t-ok {
   background: var(--color-mint-pop);
+  color: #000000;
   padding: 1px 6px;
   border-radius: 6px;
   border: 1px solid #000000;
@@ -698,9 +735,9 @@ button, a[href] {
   border-radius: var(--radius-card);
 }
 
-.badge-mint { background: var(--color-mint-pop); }
-.badge-sunburst { background: var(--color-sunburst); }
-.badge-lavender { background: var(--color-lavender); }
+.badge-mint { background: var(--color-mint-pop); color: #000000; }
+.badge-sunburst { background: var(--color-sunburst); color: #000000; }
+.badge-lavender { background: var(--color-lavender); color: #000000; }
 
 .badge-icon { font-size: 24px; flex-shrink: 0; }
 .badge-title { font-size: 14px; font-weight: 700; }
@@ -726,6 +763,7 @@ button, a[href] {
   border-radius: var(--radius-pill);
   border: var(--border-ink);
   background: var(--color-sunburst);
+  color: #000000;
   font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.032em;
@@ -736,7 +774,7 @@ button, a[href] {
   width: 8px;
   height: 8px;
   border-radius: var(--radius-pill);
-  background: var(--color-carbon);
+  background: #000000;
   display: inline-block;
 }
 
@@ -839,12 +877,60 @@ button, a[href] {
   align-self: flex-start;
   padding: 4px 10px;
   border-radius: var(--radius-pill);
-  border: var(--border-ink);
-  background: var(--color-paper-white);
+  border: 1px solid #000000;
+  background: #ffffff;
+  color: #000000;
   font-family: var(--font-mono);
   font-size: 11px;
   font-weight: 700;
   margin-bottom: 12px;
+}
+
+.infra-layer .tech-tag {
+  border-color: #000000;
+  background: #ffffff;
+  color: #000000;
+}
+
+[data-theme="dark"] .infra-layer {
+  border-color: var(--color-carbon);
+}
+
+[data-theme="dark"] .card-sky .layer-num,
+[data-theme="dark"] .card-sky .tech-tag {
+  border-color: var(--color-carbon);
+  background: var(--color-paper-white);
+  color: var(--color-carbon);
+}
+
+[data-theme="dark"] .cert-card.card-mint .project-link,
+[data-theme="dark"] .cert-card.card-lavender .project-link,
+[data-theme="dark"] .cert-card.card-sunburst .project-link {
+  background: #000000;
+  color: #ffffff;
+  border-color: #000000;
+}
+
+[data-theme="dark"] .timeline-org {
+  color: #b7a8ff;
+}
+
+[data-theme="dark"] .t-prompt {
+  color: #b7a8ff;
+}
+
+[data-theme="dark"] .site-footer {
+  background: #000000;
+  color: #f5f5f7;
+  border-top: var(--border-ink);
+}
+
+[data-theme="dark"] .footer-copy {
+  color: #f5f5f7;
+}
+
+[data-theme="dark"] .footer-pill {
+  color: #000000;
 }
 
 .layer-title {
@@ -1209,7 +1295,32 @@ button, a[href] {
   .nav-links.open { right: 0; }
   .nav-links a { width: 100%; justify-content: center; }
 
-  .mobile-toggle {
+  .theme-toggle {
+  width: 38px;
+  height: 38px;
+  border-radius: var(--radius-pill);
+  border: var(--border-ink);
+  background: var(--color-paper-white);
+  color: var(--color-carbon);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  line-height: 1;
+  transition: background-color 0.15s ease;
+}
+
+.theme-toggle:hover {
+  background: var(--color-sunburst);
+  color: #000000;
+}
+
+[data-theme="dark"] .theme-icon-light { display: none; }
+[data-theme="dark"] .theme-icon-dark { display: inline; }
+:root:not([data-theme="dark"]) .theme-icon-light { display: inline; }
+:root:not([data-theme="dark"]) .theme-icon-dark { display: none; }
+
+.mobile-toggle {
     display: inline-flex;
     z-index: 1001;
   }
