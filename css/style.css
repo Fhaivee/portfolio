@@ -911,6 +911,13 @@ button, a[href] {
   border-color: #000000;
 }
 
+[data-theme="dark"] .cert-card.card-mint .project-link:hover,
+[data-theme="dark"] .cert-card.card-lavender .project-link:hover,
+[data-theme="dark"] .cert-card.card-sunburst .project-link:hover {
+  background: #ffffff;
+  color: #000000;
+}
+
 [data-theme="dark"] .timeline-org {
   color: #b7a8ff;
 }
@@ -1124,7 +1131,6 @@ button, a[href] {
   padding: 20px 24px;
   border: var(--border-ink);
   border-radius: var(--radius-card);
-  color: var(--color-carbon);
   transition: transform 0.15s ease;
 }
 
@@ -1171,7 +1177,6 @@ button, a[href] {
   padding: 24px;
   border: var(--border-ink);
   border-radius: var(--radius-card);
-  color: var(--color-carbon);
   transition: transform 0.15s ease;
 }
 
